@@ -1,0 +1,38 @@
+version: "3.1"
+
+intents:
+  - ASK_PRICE
+  - ASK_ORDER_DETAIL
+
+entities:
+  - item
+  - order_id
+
+
+slots:
+  item:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_entity
+        entity: item
+ 
+  order_id:
+    type: text
+    influence_conversation: true
+    mappings:
+      - type: from_entity
+        entity: order_id
+
+responses:
+  utter_item:
+  - text: "Halo, baik terimakasih atas pertanyaannya sedang kita proses...."
+
+actions:
+- item_action
+- order_id_action
+- utter_item
+
+session_config:
+  session_expiration_time: 60
+  carry_over_slots_to_new_session: true

@@ -1,0 +1,11 @@
+version: "3.1"
+nlu:
+- intent: ASK_PRICE
+  examples: |
+    - Berapa harga [Kopi](item)?
+    - berapa harga [teh](item) itu?
+
+- intent: ASK_ORDER_DETAIL
+  examples: |
+    - Saya mau tanya tentang pesanan dengan id [ORD098](order_id)
+    - Cek pesanan saya dengan id [ORD099](order_id)

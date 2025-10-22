@@ -1,0 +1,15 @@
+version: "3.1"
+stories:
+- story: tanya harga
+  steps:
+    - intent: ASK_PRICE
+    - action: utter_item
+    - action: item_action
+
+- story: tanya order
+  steps:
+    - intent: ASK_ORDER_DETAIL
+    - action: utter_item
+    - action: order_id_action
+    
+ 
