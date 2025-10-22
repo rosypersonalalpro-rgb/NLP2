@@ -1,0 +1,301 @@
+text,intent
+Hai,GREETING
+Halo,GREETING
+Hei,GREETING
+Apa kabar?,GREETING
+Gimana kabarnya?,GREETING
+Semoga sehat selalu,GREETING
+Selamat pagi,GREETING
+Selamat siang,GREETING
+Selamat sore,GREETING
+Selamat malam,GREETING
+Salam kenal,GREETING
+Salam sejahtera,GREETING
+Salam hangat,GREETING
+Salam hormat,GREETING
+Salam sukses,GREETING
+Salam persahabatan,GREETING
+Salam silaturahmi,GREETING
+Selamat datang,GREETING
+"Perkenalkan, nama saya Andi",GREETING
+Nama saya Budi,GREETING
+Saya berasal dari Jakarta,GREETING
+Saya tinggal di Bandung,GREETING
+Senang bertemu dengan Anda,GREETING
+Senang bertemu denganmu,GREETING
+Senang berkenalan dengan Anda,GREETING
+Senang berkenalan denganmu,GREETING
+Senang bisa berjumpa,GREETING
+Senang bisa kenalan,GREETING
+Senang bisa bertemu,GREETING
+Saya baru di sini,GREETING
+Ini pertama kali kita bertemu,GREETING
+Saya senang bisa hadir,GREETING
+Izinkan saya memperkenalkan diri,GREETING
+Mari berkenalan,GREETING
+Saya ingin berkenalan,GREETING
+Saya senang jadi bagian dari tim ini,GREETING
+Dengan hormat,GREETING
+Salam pagi,GREETING
+Salam siang,GREETING
+Salam sore,GREETING
+Salam malam,GREETING
+Salam hangat untuk semua,GREETING
+Salam kenal semuanya,GREETING
+Senang bisa bergabung,GREETING
+Semoga kita bisa bekerjasama,GREETING
+Semoga kita bisa berteman baik,GREETING
+Senang bertemu Anda semua,GREETING
+Senang bertemu rekan baru,GREETING
+Salam bahagia,GREETING
+Salam damai,GREETING
+Boleh saya pesan <item> atas nama <nama>,ORDER
+Saya mau <item> untuk dibawa pulang,ORDER
+Tolong buatkan <item> di meja 3,ORDER
+Pesan satu <item> ya atas nama <nama>,ORDER
+Saya ingin <item> di meja 5,ORDER
+Boleh <item> untuk takeaway,ORDER
+Minta satu <item> atas nama <nama>,ORDER
+Tolong buatkan <item> di meja 7,ORDER
+Saya pesan <item> untuk dibawa pulang,ORDER
+Saya mau <item> atas nama <nama>,ORDER
+Boleh pesan <item> di meja 2,ORDER
+Saya pesan <item> untuk takeaway,ORDER
+Saya ingin <item> atas nama <nama>,ORDER
+Minta <item> di meja 4,ORDER
+Pesan satu <item> atas nama <nama>,ORDER
+Saya mau <item> untuk dibawa pulang,ORDER
+Boleh <item> di meja 6,ORDER
+Saya pesan <item> atas nama <nama>,ORDER
+Tolong buatkan <item> di meja 8,ORDER
+Saya ingin <item> untuk takeaway,ORDER
+Saya pesan <item> atas nama <nama>,ORDER
+Saya mau <item> di meja 10,ORDER
+Boleh pesan <item> atas nama <nama>,ORDER
+Saya pesan <item> untuk dibawa pulang,ORDER
+Saya ingin <item> di meja 1,ORDER
+Tolong buatkan <item> atas nama <nama>,ORDER
+Saya mau <item> di meja 9,ORDER
+Pesan satu <item> atas nama <nama>,ORDER
+Saya pesan <item> untuk dibawa pulang,ORDER
+Saya ingin <item> di meja 11,ORDER
+Boleh pesan <item> atas nama <nama>,ORDER
+Saya mau <item> untuk takeaway,ORDER
+Saya pesan <item> di meja 12,ORDER
+Saya ingin <item> atas nama <nama>,ORDER
+Saya pesan <item> untuk dibawa pulang,ORDER
+Saya mau <item> di meja 14,ORDER
+Boleh pesan <item> atas nama <nama>,ORDER
+Saya pesan <item> di meja 15,ORDER
+Saya mau <item> atas nama <nama>,ORDER
+Tolong buatkan <item> untuk dibawa pulang,ORDER
+Saya ingin <item> di meja 16,ORDER
+Pesan satu <item> atas nama <nama>,ORDER
+Saya pesan <item> di meja 18,ORDER
+Saya mau <item> untuk takeaway,ORDER
+Boleh pesan <item> atas nama <nama>,ORDER
+Saya pesan <item> di meja 19,ORDER
+Saya ingin <item> atas nama <nama>,ORDER
+Saya pesan <item> untuk dibawa pulang,ORDER
+Saya mau <item> di meja 20,ORDER
+Boleh pesan <item> atas nama <nama>,ORDER
+Saya mau pesan <item> atas nama <nama>,ORDER
+Tolong buatkan satu porsi <item> di meja 3,ORDER
+Saya ingin <item> untuk dibawa pulang,ORDER
+Boleh saya pesan <item> atas nama <nama>,ORDER
+Saya pesan <item> di meja 4,ORDER
+Minta satu porsi <item> untuk takeaway,ORDER
+Saya mau <item> atas nama <nama>,ORDER
+Pesan satu slice <item> di meja 5,ORDER
+Saya ingin <item> untuk dibawa pulang,ORDER
+Tolong siapkan <item> atas nama <nama>,ORDER
+Saya pesan <item> di meja 7,ORDER
+Saya mau <item> untuk dibawa pulang,ORDER
+Pesan satu <item> atas nama <nama>,ORDER
+Saya ingin <item> di meja 8,ORDER
+Saya pesan <item> untuk takeaway,ORDER
+Tolong buatkan <item> atas nama <nama>,ORDER
+Saya mau <item> di meja 9,ORDER
+Boleh pesan <item> atas nama <nama>,ORDER
+Saya pesan <item> untuk dibawa pulang,ORDER
+Saya ingin <item> di meja 10,ORDER
+Pesan satu slice <item> atas nama <nama>,ORDER
+Saya mau <item> di meja 11,ORDER
+Saya pesan <item> untuk takeaway,ORDER
+Saya ingin <item> atas nama <nama>,ORDER
+Tolong siapkan <item> di meja 12,ORDER
+Saya pesan <item> atas nama <nama>,ORDER
+Saya mau <item> di meja 14,ORDER
+Pesan satu <item> untuk dibawa pulang,ORDER
+Saya ingin <item> atas nama <nama>,ORDER
+Saya pesan <item> di meja 15,ORDER
+Boleh pesan <item> untuk takeaway,ORDER
+Saya mau <item> atas nama <nama>,ORDER
+Tolong buatkan <item> di meja 16,ORDER
+Saya ingin <item> atas nama <nama>,ORDER
+Saya pesan <item> untuk dibawa pulang,ORDER
+Saya mau <item> di meja 18,ORDER
+Pesan satu <item> atas nama <nama>,ORDER
+Saya ingin <item> untuk takeaway,ORDER
+Saya pesan <item> atas nama <nama>,ORDER
+Saya mau <item> di meja 19,ORDER
+Tolong siapkan <item> untuk dibawa pulang,ORDER
+Saya pesan <item> atas nama <nama>,ORDER
+Saya ingin <item> di meja 20,ORDER
+Boleh pesan <item> atas nama <nama>,ORDER
+Saya mau <item> di meja 21,ORDER
+Tolong buatkan <item> untuk dibawa pulang,ORDER
+Saya ingin <item> atas nama <nama>,ORDER
+Saya pesan <item> di meja 22,ORDER
+Saya mau <item> atas nama <nama>,ORDER
+Boleh pesan <item> untuk takeaway,ORDER
+Saya mau tanya harga <nama_item>,ASK_PRICE
+Berapa harga <nama_item>?,ASK_PRICE
+<nama_item> harganya berapa ya?,ASK_PRICE
+Boleh tahu harga <nama_item>?,ASK_PRICE
+<nama_item> berapa?,ASK_PRICE
+Harga <nama_item> berapa ya?,ASK_PRICE
+<nama_item> harganya berapa?,ASK_PRICE
+<nama_item> berapa harganya?,ASK_PRICE
+<nama_item> satu gelas berapa?,ASK_PRICE
+<nama_item> harganya berapa?,ASK_PRICE
+<nama_item> berapa?,ASK_PRICE
+<nama_item> harganya berapa?,ASK_PRICE
+<nama_item> berapa?,ASK_PRICE
+<nama_item> berapa harganya?,ASK_PRICE
+<nama_item> harganya berapa?,ASK_PRICE
+<nama_item> berapa?,ASK_PRICE
+<nama_item> harganya berapa?,ASK_PRICE
+<nama_item> berapa harganya?,ASK_PRICE
+<nama_item> berapa?,ASK_PRICE
+<nama_item> berapa harganya?,ASK_PRICE
+<nama_item> harganya berapa?,ASK_PRICE
+<nama_item> harganya berapa?,ASK_PRICE
+<nama_item> berapa ya?,ASK_PRICE
+<nama_item> berapa harganya?,ASK_PRICE
+<nama_item> harganya berapa?,ASK_PRICE
+<nama_item> berapa?,ASK_PRICE
+<nama_item> harganya berapa?,ASK_PRICE
+<nama_item> berapa harganya?,ASK_PRICE
+<nama_item> harganya berapa?,ASK_PRICE
+<nama_item> berapa ya?,ASK_PRICE
+<nama_item> harganya berapa?,ASK_PRICE
+<nama_item> berapa?,ASK_PRICE
+<nama_item> harganya berapa?,ASK_PRICE
+<nama_item> berapa?,ASK_PRICE
+<nama_item> harganya berapa?,ASK_PRICE
+<nama_item> berapa ya?,ASK_PRICE
+<nama_item> harganya berapa?,ASK_PRICE
+<nama_item> berapa?,ASK_PRICE
+<nama_item> harganya berapa?,ASK_PRICE
+<nama_item> berapa ya?,ASK_PRICE
+<nama_item> harganya berapa?,ASK_PRICE
+<nama_item> berapa?,ASK_PRICE
+<nama_item> berapa harganya?,ASK_PRICE
+<nama_item> berapa ya?,ASK_PRICE
+<nama_item> harganya berapa?,ASK_PRICE
+<nama_item> berapa?,ASK_PRICE
+<nama_item> harganya berapa?,ASK_PRICE
+<nama_item> berapa?,ASK_PRICE
+<nama_item> harganya berapa?,ASK_PRICE
+<nama_item> berapa harganya?,ASK_PRICE
+Tolong batalkan pesanan saya ya,CANCEL_ORDER
+Tolong batalkan pesanan saya,CANCEL_ORDER
+Boleh dibatalkan pesanannya?,CANCEL_ORDER
+Saya ingin membatalkan order,CANCEL_ORDER
+Batalkan order saya ya,CANCEL_ORDER
+Pesanan tadi tolong dibatalkan,CANCEL_ORDER
+Saya batal pesanannya,CANCEL_ORDER
+Batalin aja <item> yang saya pesan,CANCEL_ORDER
+Saya mau batalin <item> yang tadi,CANCEL_ORDER
+Tolong cancel order saya,CANCEL_ORDER
+Pesanan saya dibatalkan saja,CANCEL_ORDER
+Saya tidak jadi pesan,CANCEL_ORDER
+Saya mau cancel pesanan ini,CANCEL_ORDER
+Boleh cancel order sekarang?,CANCEL_ORDER
+Saya ingin pembatalan pesanan,CANCEL_ORDER
+Batalkan <item> saya,CANCEL_ORDER
+Batalkan <item> yang saya pesan,CANCEL_ORDER
+Batalkan <item>,CANCEL_ORDER
+Saya mau batalkan <item> yang tadi,CANCEL_ORDER
+Batalkan <item> saya,CANCEL_ORDER
+Boleh batalkan pesanan <item>?,CANCEL_ORDER
+Batalkan order <item>,CANCEL_ORDER
+Tolong hapus pesanan saya,CANCEL_ORDER
+Saya batal pesan <item>,CANCEL_ORDER
+Saya batal pesan <item>,CANCEL_ORDER
+Batalkan order <item>,CANCEL_ORDER
+Saya mau batalkan <item>,CANCEL_ORDER
+Tolong batalkan <item> saya,CANCEL_ORDER
+Saya batal pesan <item>,CANCEL_ORDER
+Batalkan <item> yang tadi,CANCEL_ORDER
+Saya batalin <item> yang dipesan,CANCEL_ORDER
+Tolong cancel <item>,CANCEL_ORDER
+Saya batal pesan <item>,CANCEL_ORDER
+Batalkan <item> saya,CANCEL_ORDER
+Saya mau batalkan <item>,CANCEL_ORDER
+Batalkan <item> yang tadi,CANCEL_ORDER
+Saya batalin <item>,CANCEL_ORDER
+Batalkan <item> pesanan saya,CANCEL_ORDER
+Saya mau cancel <item>,CANCEL_ORDER
+Tolong batalkan <item>,CANCEL_ORDER
+Saya batal pesan <item>,CANCEL_ORDER
+Batalkan <item>,CANCEL_ORDER
+Saya mau batalkan <item>,CANCEL_ORDER
+Batalkan <item> saya,CANCEL_ORDER
+Saya batal pesan <item>,CANCEL_ORDER
+Batalkan <item> yang dipesan,CANCEL_ORDER
+Saya batalin <item>,CANCEL_ORDER
+Batalkan <item> saya,CANCEL_ORDER
+Saya batalin <item>,CANCEL_ORDER
+Tolong batalkan semua pesanan saya,CANCEL_ORDER
+Saya ingin melihat status order saya dengan nomor order <token_order>,ASK_ORDER_DETAIL
+Bisa tolong cek pesanan saya nomor <token_order>?,ASK_ORDER_DETAIL
+Apakah order dengan nomor <token_order> sudah selesai?,ASK_ORDER_DETAIL
+Tolong update status pesanan <token_order>,ASK_ORDER_DETAIL
+Pesanan saya <token_order> sudah dikirim belum?,ASK_ORDER_DETAIL
+Saya ingin tahu status pengiriman untuk order <token_order>,ASK_ORDER_DETAIL
+Mohon info status order <token_order>,ASK_ORDER_DETAIL
+Order <token_order> itu posisinya di mana ya?,ASK_ORDER_DETAIL
+Apakah order <token_order> sudah sampai?,ASK_ORDER_DETAIL
+Status order <token_order> saat ini apa ya?,ASK_ORDER_DETAIL
+Saya mau tahu apakah order <token_order> masih diproses,ASK_ORDER_DETAIL
+Tolong cek apakah pesanan dengan nomor <token_order> sudah dikonfirmasi,ASK_ORDER_DETAIL
+Bisa bantu cek status pengiriman order <token_order>?,ASK_ORDER_DETAIL
+Sudah dikirim belum untuk order <token_order>?,ASK_ORDER_DETAIL
+Mohon info apakah order <token_order> sudah selesai diproses,ASK_ORDER_DETAIL
+Apakah pesanan saya nomor <token_order> masih dalam antrian?,ASK_ORDER_DETAIL
+Order <token_order> statusnya bagaimana sekarang?,ASK_ORDER_DETAIL
+Bisa bantu lihat detail order saya <token_order>?,ASK_ORDER_DETAIL
+Saya ingin memastikan order <token_order> sudah diterima oleh kurir,ASK_ORDER_DETAIL
+Apakah order <token_order> sudah sampai di tujuan?,ASK_ORDER_DETAIL
+Pesanan dengan nomor <token_order> sudah diantar belum?,ASK_ORDER_DETAIL
+Bisa tahu estimasi pengiriman untuk <token_order>?,ASK_ORDER_DETAIL
+Saya ingin tahu kapan order <token_order> sampai,ASK_ORDER_DETAIL
+Tolong bantu saya cek status pemrosesan order <token_order>,ASK_ORDER_DETAIL
+Order <token_order> sedang di tahap apa sekarang?,ASK_ORDER_DETAIL
+Saya mau tahu apakah pesanan <token_order> sudah keluar dari gudang,ASK_ORDER_DETAIL
+Sudah dikirim belum order <token_order>?,ASK_ORDER_DETAIL
+Saya ingin update status pesanan <token_order>,ASK_ORDER_DETAIL
+Mohon bantu periksa order <token_order>,ASK_ORDER_DETAIL
+Order saya <token_order> kenapa belum sampai?,ASK_ORDER_DETAIL
+Bisa bantu saya lihat perkembangan order <token_order>?,ASK_ORDER_DETAIL
+Saya mau konfirmasi status pesanan dengan nomor <token_order>,ASK_ORDER_DETAIL
+Status pengiriman untuk order <token_order> apa ya sekarang?,ASK_ORDER_DETAIL
+Apakah pesanan <token_order> sudah diterima penerima?,ASK_ORDER_DETAIL
+Mohon update terbaru untuk order <token_order>,ASK_ORDER_DETAIL
+Tolong infokan apakah order <token_order> sudah dikirim,ASK_ORDER_DETAIL
+Saya mau tahu apakah order <token_order> sudah selesai semua,ASK_ORDER_DETAIL
+Status pesanan <token_order> gimana ya?,ASK_ORDER_DETAIL
+Sudah sampai belum order <token_order>?,ASK_ORDER_DETAIL
+Bisa cek progress order <token_order>?,ASK_ORDER_DETAIL
+Mohon update detail status order saya <token_order>,ASK_ORDER_DETAIL
+Apakah order <token_order> sudah dikonfirmasi pembayarannya?,ASK_ORDER_DETAIL
+Tolong cek apakah order <token_order> masih aktif,ASK_ORDER_DETAIL
+Saya mau tahu update terakhir untuk order <token_order>,ASK_ORDER_DETAIL
+Order <token_order> sedang dalam proses apa sekarang?,ASK_ORDER_DETAIL
+Apakah pesanan <token_order> sudah dibatalkan atau masih jalan?,ASK_ORDER_DETAIL
+Saya ingin tahu apakah order <token_order> masih dalam perjalanan,ASK_ORDER_DETAIL
+Bisa bantu konfirmasi status terkini order <token_order>?,ASK_ORDER_DETAIL
+Order saya dengan nomor <token_order> apakah sudah diantar?,ASK_ORDER_DETAIL
+Tolong kirimkan update status untuk order <token_order>,ASK_ORDER_DETAIL

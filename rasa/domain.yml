@@ -3,6 +3,9 @@ version: "3.1"
 intents:
   - ASK_PRICE
   - ASK_ORDER_DETAIL
+  - CANCEL_ORDER
+  - ORDER
+  - GREETING
 
 entities:
   - item
@@ -27,11 +30,20 @@ slots:
 responses:
   utter_item:
   - text: "Halo, baik terimakasih atas pertanyaannya sedang kita proses...."
+  utter_GREETING:
+  - text: "Halo! Ada yang bisa saya bantu?"
+  utter_ORDER:
+  - text: "Terima kasih atas pesanan Anda! Pesanan Anda sedang kami proses."
+  utter_CANCEL_ORDER:
+  - text: "Pesanan Anda telah dibatalkan. Apakah ada yang bisa saya bantu lagi?"
 
 actions:
 - item_action
 - order_id_action
 - utter_item
+- utter_GREETING
+- utter_ORDER
+- utter_CANCEL_ORDER
 
 session_config:
   session_expiration_time: 60

@@ -1,5 +1,25 @@
 version: "3.1"
 nlu:
+- intent: GREETING
+  examples: |
+    - halo
+    - hi
+    - selamat pagi
+    - hai
+    
+- intent: ORDER
+  examples: |
+    - Saya mau pesan [Nasi Goreng](item)
+    - Pesan [Mie Ayam](item) untuk saya
+    - Tolong buatkankan saya [Sate Ayam](item)
+
+- intent: CANCEL_ORDER
+  examples: |
+    - Saya ingin batalkan pesanan dengan id [ORD123](order_id)
+    - Tolong batalkan pesanan saya dengan id [ORD456](order_id)
+    - Batalkan pesanan saya
+
+
 - intent: ASK_PRICE
   examples: |
     - Berapa harga [Kopi](item)?
@@ -8,4 +28,4 @@ nlu:
 - intent: ASK_ORDER_DETAIL
   examples: |
     - Saya mau tanya tentang pesanan dengan id [ORD098](order_id)
-    - Cek pesanan saya dengan id [ORD099](order_id)
+    - Cek pesanan saya dengan id [ORD096](order_id)

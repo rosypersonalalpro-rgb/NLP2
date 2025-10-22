@@ -1,5 +1,20 @@
 version: "3.1"
 stories:
+- story: perkenalan 
+  steps:
+    - intent: GREETING
+    - action: utter_GREETING
+
+- story: Pesan item
+  steps:
+    - intent: ORDER
+    - action: utter_ORDER
+
+- story: Batalkan order
+  steps:
+    - intent: CANCEL_ORDER
+    - action: utter_CANCEL_ORDER
+
 - story: tanya harga
   steps:
     - intent: ASK_PRICE
